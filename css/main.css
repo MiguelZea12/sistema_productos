@@ -1,0 +1,26 @@
+/* ==================== SISTEMA DE PRODUCTOS - ESTILOS ==================== */
+/* Arquitectura CSS modular para mejor mantenimiento */
+
+/* Variables globales y reset */
+@import 'base.css';
+
+/* Layout principal (sidebar, topbar, content) */
+@import 'layout.css';
+
+/* Componentes reutilizables (cards, buttons) */
+@import 'components.css';
+
+/* Formularios e inputs */
+@import 'forms.css';
+
+/* Tablas y listados */
+@import 'tables.css';
+
+/* Alertas y badges */
+@import 'alerts.css';
+
+/* Modales y diálogos */
+@import 'modals.css';
+
+/* Utilidades, animaciones y responsive */
+@import 'utilities.css';

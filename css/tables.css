@@ -1,0 +1,198 @@
+/* ==================== TABLE ==================== */
+.table-container {
+    overflow-x: auto;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--gray-200);
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    max-width: 100%;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 600px; /* Asegura que la tabla tenga un ancho mínimo */
+}
+
+.table thead {
+    background: var(--gray-50);
+}
+
+.table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--gray-700);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--gray-900);
+}
+
+.table tbody tr {
+    transition: var(--transition-fast);
+}
+
+.table tbody tr:hover {
+    background: var(--gray-50);
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ==================== PAGINATION ==================== */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+    padding: 0.5rem;
+}
+
+.pagination button,
+.pagination a {
+    padding: 0.625rem 1rem;
+    border: 1px solid var(--gray-300);
+    background: white;
+    color: var(--gray-700);
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: var(--transition-fast);
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    min-width: 44px; /* Touch target mínimo */
+    text-align: center;
+}
+
+.pagination button:hover,
+.pagination a:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+    transform: translateY(-1px);
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background: var(--gray-100);
+}
+
+.pagination button:disabled:hover {
+    transform: none;
+    background: var(--gray-100);
+    color: var(--gray-700);
+    border-color: var(--gray-300);
+}
+
+.pagination .active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+    font-weight: 600;
+}
+
+.pagination span {
+    color: var(--gray-500);
+    font-size: 0.875rem;
+    padding: 0 0.5rem;
+}
+
+/* ==================== RESPONSIVE TABLES ==================== */
+@media (max-width: 768px) {
+    .table-container {
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+        overflow-x: auto;
+    }
+    
+    .table-responsive {
+        overflow-x: auto !important;
+        display: block;
+        max-width: 100%;
+        margin: 0;
+    }
+    
+    .table {
+        font-size: 0.8125rem;
+        display: table;
+        width: 100%;
+        table-layout: auto;
+    }
+    
+    .table th,
+    .table td {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.8125rem;
+        white-space: nowrap;
+    }
+    
+    .table th {
+        white-space: nowrap;
+    }
+    
+    .pagination {
+        gap: 0.25rem;
+        margin-top: 1rem;
+    }
+    
+    .pagination button,
+    .pagination a {
+        padding: 0.625rem 0.75rem;
+        font-size: 0.8125rem;
+        min-width: 40px;
+    }
+    
+    .pagination span {
+        font-size: 0.8125rem;
+        padding: 0 0.25rem;
+    }
+    
+    /* Ajustar grid de estadísticas en móvil */
+    .grid-cols-3 {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .table {
+        font-size: 0.75rem;
+    }
+    
+    .table th,
+    .table td {
+        padding: 0.625rem 0.375rem;
+        font-size: 0.75rem;
+    }
+    
+    .pagination {
+        justify-content: center;
+    }
+    
+    .pagination button,
+    .pagination a {
+        padding: 0.5rem 0.625rem;
+        font-size: 0.75rem;
+        min-width: 36px;
+    }
+    
+    .pagination span {
+        display: none; /* Oculta "Página X de Y" en pantallas muy pequeñas */
+    }
+}

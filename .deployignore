@@ -1,0 +1,10 @@
+.git/
+.gitignore
+.vscode/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.env.production
+DEPLOY.md
+README.md

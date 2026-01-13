@@ -1,0 +1,43 @@
+# Variables de entorno
+.env
+
+# Archivos de configuración con datos sensibles
+includes/config.php
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error_log
+
+# Etiquetas generadas
+etiquetas/*.pdf
+etiquetas/*.png
+etiquetas/*.jpg
+
+# Backups
+*.sql.backup
+*.sql.bak
+backup/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+# Node modules (si usas npm)
+node_modules/
+
+# Composer (si usas composer)
+vendor/
+composer.lock
